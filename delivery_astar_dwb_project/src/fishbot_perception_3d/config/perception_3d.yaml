@@ -1,0 +1,29 @@
+pointcloud_filter_node:
+  ros__parameters:
+    use_sim_time: true
+    input_topic: /points_raw
+    filtered_topic: /points_filtered
+    obstacle_topic: /points_obstacles
+    max_range: 10.0
+    min_range: 0.20
+    min_z: -1.2
+    max_z: 2.0
+    obstacle_min_z: -0.35
+    obstacle_max_z: 1.7
+    voxel_size: 0.08
+    max_points_per_cloud: 35000
+
+traversability_grid_node:
+  ros__parameters:
+    use_sim_time: true
+    input_topic: /points_filtered
+    grid_topic: /traversability_grid
+    frame_id: map
+    resolution: 0.20
+    width_m: 50.0
+    height_m: 36.0
+    origin_x: -25.0
+    origin_y: -18.0
+    max_step_height: 0.10
+    max_slope_deg: 15.0
+    publish_rate: 2.0

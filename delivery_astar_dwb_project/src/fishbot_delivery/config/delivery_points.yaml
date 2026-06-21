@@ -1,0 +1,38 @@
+# 无人快递小车配送点配置
+# 坐标系使用 map，必须与 fishbot_navigation2/maps/delivery_map.yaml 和 Gazebo 世界对应。
+# x/y 单位：m；yaw 单位：rad。
+
+waypoints:
+  - name: "1号楼取件点"
+    x: -4.7
+    y: 1.4
+    yaw: 0.0
+    receiver: "住户A"
+    message: "快递到了，请到1号楼取件点取件。"
+
+  - name: "2号楼取件点"
+    x: 0.0
+    y: 1.4
+    yaw: 0.0
+    receiver: "住户B"
+    message: "快递到了，请到2号楼取件点取件。"
+
+  - name: "3号楼取件点"
+    x: 4.7
+    y: 1.4
+    yaw: 3.14
+    receiver: "住户C"
+    message: "快递到了，请到3号楼取件点取件。"
+
+  - name: "4号楼取件点"
+    x: 5.0
+    y: -1.6
+    yaw: 3.14
+    receiver: "住户D"
+    message: "快递到了，请到4号楼取件点取件。"
+
+depot:
+  name: "快递驿站"
+  x: -5.4
+  y: -3.6
+  yaw: 0.0

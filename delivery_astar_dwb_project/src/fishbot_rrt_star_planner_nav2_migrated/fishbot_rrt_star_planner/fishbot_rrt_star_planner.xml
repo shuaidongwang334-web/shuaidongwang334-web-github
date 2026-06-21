@@ -1,0 +1,10 @@
+<library path="fishbot_rrt_star_planner">
+  <class
+    name="fishbot_rrt_star_planner/RRTStarPlanner"
+    type="fishbot_rrt_star_planner::RRTStarPlanner"
+    base_class_type="nav2_core::GlobalPlanner">
+    <description>
+      A migrated ROS2 Nav2 RRT* global planner based on rafaelbarretorb/rrt_star_global_planner.
+    </description>
+  </class>
+</library>

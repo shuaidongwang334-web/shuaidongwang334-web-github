@@ -1,0 +1,14 @@
+<library path="fishbot_rrt_planner">
+  <class
+    name="fishbot_rrt_planner/RRTGlobalPlanner"
+    type="fishbot_rrt_planner::RRTGlobalPlanner"
+    base_class_type="nav2_core::GlobalPlanner">
+    <description>Sampling-based RRT global planner for Nav2.</description>
+  </class>
+  <class
+    name="fishbot_rrt_planner/RRTLocalController"
+    type="fishbot_rrt_planner::RRTLocalController"
+    base_class_type="nav2_core::Controller">
+    <description>Local RRT controller with pure-pursuit tracking for Nav2.</description>
+  </class>
+</library>

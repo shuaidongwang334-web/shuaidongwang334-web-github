@@ -1,0 +1,50 @@
+# 无人快递小车多用户配送点配置（large_delivery_map / large_delivery_world）
+# 坐标已按 large_delivery_map.pgm 检查，均位于白色可通行区域。
+# need_pickup: true 表示用户取件点，到点后发布“快递到了，请取件”通知。
+
+waypoints:
+  - name: "5号楼用户取件点"
+    x: -12.5
+    y: -5.3
+    yaw: 0.0
+    receiver: "用户E"
+    message: "用户E，您的快递已到达5号楼取件点，请及时取件。"
+    need_pickup: true
+
+  - name: "1号楼用户取件点"
+    x: -13.0
+    y: 5.2
+    yaw: 0.0
+    receiver: "用户A"
+    message: "用户A，您的快递已到达1号楼取件点，请及时取件。"
+    need_pickup: true
+
+  - name: "2号楼用户取件点"
+    x: -4.5
+    y: 6.5
+    yaw: 0.0
+    receiver: "用户B"
+    message: "用户B，您的快递已到达2号楼取件点，请及时取件。"
+    need_pickup: true
+
+  - name: "3号楼用户取件点"
+    x: 8.8
+    y: 5.7
+    yaw: 3.14
+    receiver: "用户C"
+    message: "用户C，您的快递已到达3号楼取件点，请及时取件。"
+    need_pickup: true
+
+  - name: "4号楼用户取件点"
+    x: 11.0
+    y: -5.2
+    yaw: 3.14
+    receiver: "用户D"
+    message: "用户D，您的快递已到达4号楼取件点，请及时取件。"
+    need_pickup: true
+
+depot:
+  name: "快递驿站"
+  x: -18.0
+  y: -12.0
+  yaw: 0.0
